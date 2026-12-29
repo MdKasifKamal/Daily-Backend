@@ -7,7 +7,7 @@ const app = require('./src/app');
 const mongoose = require("mongoose")
 
 function connectToDb() {
-    mongoose.connect("mongodb+srv://Kasif:94NND4oyOPv8oy7P@cluster0.kecoovb.mongodb.net/da-6")
+    mongoose.connect("write your mongodb here")
         .then(() => {
             console.log("Connected to Database")
         })
